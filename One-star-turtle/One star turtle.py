@@ -1,0 +1,12 @@
+import turtle
+tanush = turtle.Turtle()
+tanush.right(144)
+tanush.forward(100)
+tanush.right(144)
+tanush.forward(100)
+tanush.right(144)
+tanush.forward(100)
+tanush.right(144)
+tanush.forward(100)
+tanush.right(144)
+tanush.forward(100)
